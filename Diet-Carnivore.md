@@ -20,7 +20,7 @@
 * Cooked Salmon
 
 ## Raw
-[Item -> Food] means you eat the Item but it acts like you ate he food, so if you ate some Raw Beef it'll give 8 Hunger as if you ate Cooked Beef.
+[Item -> Food] means you eat the Item but it acts like you ate the food, so if you ate some Raw Beef it'll give 8 Hunger as if you ate Cooked Beef.
 * Rotten Flesh
 * Spider Eye
 * Pufferfish
