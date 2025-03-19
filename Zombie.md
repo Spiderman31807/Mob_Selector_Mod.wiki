@@ -1,0 +1,14 @@
+### Extension of [[Monster](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Monster) -> [Mob](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Mob) -> [Base](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Base)]
+* **Source Code:** [ZombieInfo](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20ZombieInfo)
+* **Respawn Location:** Unmodified at Night, Underground at Day
+* **Diet:** [Carnivore (Raw)](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Diet%20Carnivore)
+* **Speed:** Sightly faster than a Zombie (while walking)
+* **Chance to spawn as Baby:** 20% (0.05/1)
+
+* **Attributes**:
+  * Burns in daylight
+  * Can trade with Zombie Villagers
+  * Immune to drowning
+  * Turns into [Drowned](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Drowned) after shaking for 15 seconds, triggered by being underwater for 30 seconds
+  * Chance to convert a Villager into a Zombie Villager upon the killing blow (100% Chance on hard difficultly otherwise 50/50)
+  * Drops Zombie Skull upon being blown up by a Charged Creeper
