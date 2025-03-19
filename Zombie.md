@@ -1,7 +1,7 @@
 ### Extension of [[Monster](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Monster) -> [Mob](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Mob) -> [Base](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Base)]
 * **Source Code:** [ZombieInfo](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20ZombieInfo)
 * **Respawn Location:** Unmodified at Night, Underground at Day
-* **Diet:** [Carnivore (Raw)](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Diet%20Carnivore)
+* **Diet:** Modified instance of [Carnivore (Raw)](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Diet%20Carnivore), which buffs Rotten Flesh, Spider Eyes & Poisonous Potato (Flesh -> Bread, Eye -> Golden Carrot, Potato -> Baked Potato)
 * **Speed:** Sightly faster than a Zombie (while walking)
 * **Chance to spawn as Baby:** 20% (0.05/1)
 
