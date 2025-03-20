@@ -2,7 +2,7 @@
 * **Source Code:** [DrownedInfo](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20DrownedInfo)
 * **Respawn Location:** Underwater
 
-* **Attributes (Look at Zombie for inherited Attributes)**:
+* **Attributes (Look at [Zombie](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Zombie) for inherited Attributes)**:
   * Does not drop any Skull when being blown up by a Charged Creeper
   * Replaced Hurt sound with Drowned Hurt Sound
   * Replaced Death sound with Drowned death Sound
