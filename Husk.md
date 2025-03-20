@@ -4,7 +4,7 @@
 
 * **Attributes (Look at [Zombie](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Zombie) for inherited Attributes)**:
   * Does not burn in daylight
-  * Water Conversion turns user into Zombie instead of Drowned
+  * Water Conversion turns user into [Zombie](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Zombie) instead of [Drowned](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Drowned)
   * Inflicts Hunger effect on Victim when hit with an empty hand
   * Does not drop any Skull when being blown up by a Charged Creeper
   * Replaced Hurt sound with Husk Hurt Sound
