@@ -7,4 +7,4 @@
   * Replaced Hurt sound with Drowned Hurt Sound
   * Replaced Death sound with Drowned death Sound
   * Replaced Step sound with Drowned step Sound
-  * Occasionally plays Zombie Drowned Sound
+  * Occasionally plays Drowned ambient Sound
