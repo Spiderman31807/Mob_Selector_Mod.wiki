@@ -9,7 +9,7 @@
   * Burns in daylight
   * Tagged as [Undead](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Undead)
   * Can trade with Zombie Villagers
-  * Turns into [Drowned](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Drowned) after shaking for 15 seconds, triggered by being underwater for 30 seconds
+  * Turns into [Drowned](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Drowned) after shaking for 15 seconds, triggered by being underwater for 30 seconds (this will be referred to as Water Converting by sub types)
   * Chance to convert a Villager into a Zombie Villager upon the killing blow (100% Chance on hard difficultly otherwise 50/50)
   * Chance to spawn with either an Iron Sword or Iron Shovel (only applies to first spawn, to avoid farming exploit)
   * Drops Zombie Skull upon being blown up by a Charged Creeper
