@@ -48,7 +48,7 @@ public class ZombieInfo extends MonsterInfo {
 	public int conversionTime;
 
 	public ZombieInfo(Player player, CompoundTag compound) {
-		super(player, compound);
+		super(EntityType.ZOMBIE, player, compound);
 	}
 
 	public ZombieInfo(Player player) {
@@ -268,7 +268,7 @@ public class ZombieInfo extends MonsterInfo {
 
 	@Override
 	public EntityType<? extends Zombie> getType(EntityType original) {
-		return (EntityType<? extends Zombie>) EntityType.ZOMBIE;
+		return (EntityType<? extends Zombie>) super.getType(original);
 	}
 
 	public boolean canSpawnInLiquids() {
@@ -346,8 +346,7 @@ public class ZombieInfo extends MonsterInfo {
 			if (source.getEntity() instanceof Creeper creeper && creeper.canDropMobsSkull()) {
 				creeper.increaseDroppedSkulls();
 				this.spawnAtLocation(server, skull);
-			}
- else if(source.getEntity() instanceof InfoHolder holder && holder.getInfo(false) instanceof CreeperInfo creeper && creeper.canDropMobsSkull()) {
+			} else if (source.getEntity() instanceof InfoHolder holder && holder.getInfo() instanceof CreeperInfo creeper && creeper.canDropMobsSkull()) {
 				creeper.increaseDroppedSkulls();
 				this.spawnAtLocation(server, skull);
 			}
