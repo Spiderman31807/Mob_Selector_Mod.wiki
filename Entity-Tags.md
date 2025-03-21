@@ -2,6 +2,9 @@
 Some Tags affect certain gameplay features like `Can Breathe Underwater` or `Deflects Projectiles` while others are more so just for filtering in commands and targeting, like `Aquatic` or `Wither Friends` also tags can include other tags as well as Entities to allow piggybacking data.
 * [Aquatic](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/EntityTag%20Aquatic)
 * [Arthropod](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/EntityTag%20Arthropod)
+* [Axolotl Always Hostile](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/EntityTag%20Axolotl%20Always%20Hostile)
+* [Axolotl Hunt Targets](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/EntityTag%20Axolotl%20Hunt%20Targets)
+* [Beehive Inhabitors](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/EntityTag%20Beehive%20Inhabitors)
 * [Can Breathe Underwater](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/EntityTag%20Can%20Breathe%20Underwater)
 * [Deflects Projectiles](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/EntityTag%20Deflects%20Projectiles)
 * [Dismounts Underwater](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/EntityTag%20Dismounts%20Underwater)
