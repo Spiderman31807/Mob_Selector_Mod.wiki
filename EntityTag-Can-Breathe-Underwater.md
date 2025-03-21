@@ -1,0 +1,16 @@
+* Tagged Entities:
+  * [Axolotl](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Axolotl)
+  * [Frog](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Frog)
+  * [Guardian](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Guardian)
+  * [Elder Guardian](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Elder%20Guardian)
+  * [Turtle](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Turtle)
+  * [Glow Squid](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Glow%20Squid)
+  * [Cod](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Cod)
+  * [Pufferfish](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Pufferfish)
+  * [Salmon](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Salmon)
+  * [Squid](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Squid)
+  * [Tropical Fish](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Tropical%20Fish)
+  * [Tadpole](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Tadpole)
+  * [Armor Stand](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Armor%20Stand)
+* Tagged Tags:
+  * [Undead](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/EntityTag%20Undead)
