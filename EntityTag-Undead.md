@@ -3,7 +3,7 @@
   * [Phantom](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Phantom)
 * Tagged Tags:
   * [Skeletons](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/EntityTag%20Skeletons)
-  * [Zombies](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/EntityTag%Zombies)
+  * [Zombies](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/EntityTag%20Zombies)
 * Used in Tags:
   * [Can Breathe Underwater](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/EntityTag%20Can%20Breathe%20Underwater)
   * [Ignores Poison And Regen](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/EntityTag%20Ignores%20Poison%20And%20Regen)
