@@ -1,0 +1,13 @@
+* Tagged Entities:
+  * [Camel](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Camel)
+  * [Chicken](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Chicken)
+  * [Donkey](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Donkey)
+  * [Horse](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Horse)
+  * [Llama](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Llama)
+  * [Mule](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Mule)
+  * [Pig](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Pig)
+  * [Ravager](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Ravager)
+  * [Spider](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Spider)
+  * [Strider](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Strider)
+  * [Trader Llama](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Trader%20Llama)
+  * [Zombie Horse](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Zombie%20Horse)
