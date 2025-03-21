@@ -1,0 +1,10 @@
+* Tagged Entities:
+  * [Breeze](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Breeze)
+  * [Skeleton](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Skeleton)
+  * [Bogged](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Bogged)
+  * [Stray](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Stray)
+  * [Zombie](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Zombie)
+  * [Husk](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Husk)
+  * [Spider](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Spider)
+  * [Cave Spider](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Cave%20Spider)
+  * [Slime](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Slime)
