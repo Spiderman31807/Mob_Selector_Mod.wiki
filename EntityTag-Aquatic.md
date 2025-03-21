@@ -12,4 +12,4 @@
   * [Glow Squid](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Glow%20Squid)
   * [Tadpole](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Tadpole)
 * Used in Tags:
-  * [Sensitive To Impaling](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/EntityTag%20Sensitive%20T%20Impaling)
+  * [Sensitive To Impaling](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/EntityTag%20Sensitive%20To%20Impaling)
