@@ -23,10 +23,11 @@ import net.minecraft.client.renderer.entity.EntityRenderer;
 import net.minecraft.client.renderer.entity.DrownedRenderer;
 
 import java.util.List;
+import net.minecraft.world.entity.monster.Drowned;
 
 public class DrownedInfo extends ZombieInfo {
 	public DrownedInfo(Player player, CompoundTag compound) {
-		super(player, compound);
+		super(EntityType.DROWNED, Drowned.class, player, compound);
 	}
 
 	public DrownedInfo(Player player) {
@@ -41,11 +42,6 @@ public class DrownedInfo extends ZombieInfo {
 	@Override
 	public EntityRenderer getRenderer() {
 		return new DrownedRenderer(Utils.getContext());
-	}
-
-	@Override
-	public EntityType<? extends Zombie> getType(EntityType original) {
-		return EntityType.DROWNED;
 	}
 
 	@Override
