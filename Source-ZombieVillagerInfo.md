@@ -8,7 +8,7 @@ import net.minecraft.world.entity.npc.VillagerType;
 import net.minecraft.world.entity.npc.VillagerProfession;
 import net.minecraft.world.entity.npc.VillagerDataHolder;
 import net.minecraft.world.entity.npc.VillagerData;
-import net.minecraft.world.entity.monster.Zombie;
+import net.minecraft.world.entity.monster.ZombieVillager;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.sounds.SoundEvents;
@@ -28,12 +28,13 @@ import com.mojang.serialization.Dynamic;
 import com.mojang.serialization.DataResult;
 
 public class ZombieVillagerInfo extends CurableZombieInfo implements VillagerDataHolder {
+	public static final Synched villagerData = Synched.VillagerData;
 	public Tag gossips;
 	public MerchantOffers tradeOffers;
 	public int villagerXp;
 
 	public ZombieVillagerInfo(Player player, CompoundTag compound) {
-		super(player, compound);
+		super(EntityType.ZOMBIE_VILLAGER, ZombieVillager.class, player, compound);
 	}
 
 	public ZombieVillagerInfo(Player player) {
@@ -45,6 +46,15 @@ public class ZombieVillagerInfo extends CurableZombieInfo implements VillagerDat
 	}
 
 	// Custom Code
+	@Override
+	public void reset() {
+		super.reset();
+		this.gossips = null;
+		this.tradeOffers = null;
+		this.villagerXp = 0;
+		this.reset(villagerData);
+	}
+	
 	@Override
 	public EntityRenderer getRenderer() {
 		return new ZombieVillagerRenderer(Utils.getContext());
@@ -60,11 +70,6 @@ public class ZombieVillagerInfo extends CurableZombieInfo implements VillagerDat
 		super.modifyState(state);
 		if (state instanceof ZombieVillagerRenderState zombieState)
 			zombieState.villagerData = this.getVillagerData();
-	}
-
-	@Override
-	public EntityType<? extends Zombie> getType(EntityType original) {
-		return EntityType.ZOMBIE_VILLAGER;
 	}
 
 	// ZombieVillager.class Code
@@ -154,12 +159,12 @@ public class ZombieVillagerInfo extends CurableZombieInfo implements VillagerDat
 
 	@Override
 	public void setVillagerData(VillagerData data) {
-		this.setData("VillagerData", data);
+		this.set(villagerData, data);
 	}
 
 	@Override
 	public VillagerData getVillagerData() {
-		return this.getData("villagerData", new VillagerData(VillagerType.PLAINS, VillagerProfession.NONE, 1));
+		return this.get(villagerData);
 	}
 
 	public int getVillagerXp() {
