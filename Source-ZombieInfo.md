@@ -40,15 +40,21 @@ import net.minecraft.client.renderer.entity.state.EntityRenderState;
 import net.minecraft.client.renderer.entity.ZombieRenderer;
 import net.minecraft.client.renderer.entity.EntityRenderer;
 
-public class ZombieInfo extends MonsterInfo {
+public class ZombieInfo extends MonsterInfo implements MaturableInfo {
 	public static final ResourceLocation ChargeId = ResourceLocation.withDefaultNamespace("reinforcement_caller_charge");
 	public static final AttributeModifier ChargeMod = new AttributeModifier(ChargeId, -0.05F, AttributeModifier.Operation.ADD_VALUE);
 	public static final EntityDimensions BabyHitbox = EntityType.ZOMBIE.getDimensions().scale(0.5F).withEyeHeight(0.93F);
+	public static final Synched specialType = Synched.SpecialType;
+	public static final Synched waterConverting = Synched.DrownedConverting;
 	public int inWaterTime;
 	public int conversionTime;
 
+	public ZombieInfo(EntityType type, Class typeClass, Player player, CompoundTag compound) {
+		super(type, typeClass, player, compound);
+	}
+
 	public ZombieInfo(Player player, CompoundTag compound) {
-		super(EntityType.ZOMBIE, player, compound);
+		this(EntityType.ZOMBIE, Zombie.class, player, compound);
 	}
 
 	public ZombieInfo(Player player) {
@@ -60,6 +66,20 @@ public class ZombieInfo extends MonsterInfo {
 	}
 
 	// Custom Code
+	@Override
+	public void reset() {
+		super.reset();
+		this.reset(specialType);
+		this.reset(waterConverting);
+		this.inWaterTime = 0;
+		this.conversionTime = 0;
+	}
+	
+	@Override
+	public float babySpawnChance() {
+		return 0.05f;
+	}
+	
 	@Override
 	public void setupAttributes() {
 		super.setupAttributes();
@@ -113,12 +133,12 @@ public class ZombieInfo extends MonsterInfo {
 	public void resetDrownedConverting() {
 		this.inWaterTime = -1;
 		this.conversionTime = 0;
-		this.setData("DrownedConverting", false);
+		this.set(waterConverting, false);
 	}
 
 	// Zombie.class Code
 	public boolean isUnderWaterConverting() {
-		return this.getData("DrownedConverting", false);
+		return this.get(waterConverting);
 	}
 
 	public boolean convertsInWater() {
@@ -169,7 +189,7 @@ public class ZombieInfo extends MonsterInfo {
 
 	public void startUnderWaterConversion(int time) {
 		this.conversionTime = time;
-		this.setData("DrownedConverting", true);
+		this.set(waterConverting, true);
 	}
 
 	public void doUnderWaterConversion() {
