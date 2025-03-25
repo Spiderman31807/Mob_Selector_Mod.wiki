@@ -1,10 +1,10 @@
 ### Formatted in the structure of extensions with `[number]` showing how many things they extend going up the tree
 unlike with the Entities list, only things that are actually currently coded will appear in this structure, however not everything has a Wiki Source Code yet so not all of them have links.
-* [0] Base
-  * [1] Mob
-    * [2] Flying Mob
+* [0] [Base](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20BaseInfo)
+  * [1] [Mob](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20MobInfo)
+    * [2] [Flying Mob](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20FlyingMobInfo)
       * [3] Ghast
-    * [2] Monster
+    * [2] [Monster](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20MonsterInfo)
       * [3] [Zombie](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20ZombieInfo)
         * [4] [Husk](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20HuskInfo)
         * [4] [Drowned](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20DrownedInfo)
