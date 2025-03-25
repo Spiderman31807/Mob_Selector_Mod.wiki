@@ -6,7 +6,7 @@ import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.entity.monster.Zombie;
+import net.minecraft.world.entity.monster.Husk;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Entity;
@@ -25,7 +25,7 @@ import java.util.List;
 
 public class HuskInfo extends ZombieInfo {
 	public HuskInfo(Player player, CompoundTag compound) {
-		super(player, compound);
+		super(EntityType.HUSK, Husk.class, player, compound);
 	}
 
 	public HuskInfo(Player player) {
@@ -40,11 +40,6 @@ public class HuskInfo extends ZombieInfo {
 	@Override
 	public EntityRenderer getRenderer() {
 		return new HuskRenderer(Utils.getContext());
-	}
-
-	@Override
-	public EntityType<? extends Zombie> getType(EntityType original) {
-		return EntityType.HUSK;
 	}
 
 	@Override
