@@ -15,7 +15,7 @@ unlike with the Entities list, only things that are actually currently coded wil
         * [4] [Skeleton](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20SkeletonInfo)
         * [4] [Stray](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20StrayInfo)
         * [4] [Bogged](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20BoggedInfo)
-        * [4] [Wither Skeleton](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20WitherSkeletonnInfo)
+        * [4] [Wither Skeleton](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20WitherSkeletonInfo)
       * [3] Creeper
       * [3] Abstract Piglin
         * [4] Piglin
