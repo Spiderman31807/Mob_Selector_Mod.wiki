@@ -11,7 +11,7 @@ Unlike with the Entities list, only things that are actually currently coded wil
   * [1] [Player](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20PlayerInfo) ✅
   * [1] [Mob](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20MobInfo) ✅
     * [2] [Flying Mob](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20FlyingMobInfo) ✅
-      * [3] Ghast #️⃣
+      * [3] [Ghast](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20GhastInfo) ✅
     * [2] [Monster](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20MonsterInfo) ✅
       * [3] [Zombie](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20ZombieInfo) ✅
         * [4] [Husk](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20HuskInfo) ✅
@@ -24,7 +24,9 @@ Unlike with the Entities list, only things that are actually currently coded wil
         * [4] [Stray](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20StrayInfo) ✅
         * [4] [Bogged](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20BoggedInfo) ✅
         * [4] [Wither Skeleton](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20WitherSkeletonInfo) ✅
-      * [3] Creeper ✅
-      * [3] Abstract Piglin ✅
-        * [4] Piglin ✅
-      * [3] Blaze ✅
+      * [3] [Creeper](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20WitherSkeletonInfo) ✅
+      * [3] [Abstract Piglin](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20WitherSkeletonInfo) ✅
+        * [4] [Piglin](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20AbstractPiglinInfo) ✅
+        * [4] [Piglin Brute](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20PiglinBruteInfo) ✅
+      * [3] [Blaze](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20BlazeInfo) ✅
+      * [3] [Enderman](https://github.com/Spiderman31807/Mob_Selector_Mod/wiki/Source%20EndermanInfo) ✅
